@@ -1,0 +1,2237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Muhammad Azaan M R | AZN Labs</title>
+
+    <meta name="description"
+        content="AZN Labs, a premium Android app development brand creating polished and useful mobile applications. Created by Muhammad Azaan">
+
+    <meta name="author" content="Muhammad Azaan M R, AZN Labs">
+
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+    <meta name="theme-color" content="#080a0d">
+
+    <link rel="canonical" href="https://azaanmr.github.io/">
+
+    <link rel="icon" type="image/png" href="/favicon.png">
+
+
+    <!-- =========================================================
+         OPEN GRAPH
+    ========================================================== -->
+
+    <meta property="og:title" content="Muhammad Azaan M R | AZN Labs">
+
+    <meta property="og:description" content="AZN Labs — premium Android applications by Muhammad Azaan M R.">
+
+    <meta property="og:url" content="https://azaanmr.github.io/">
+
+    <meta property="og:type" content="website">
+
+    <meta property="og:site_name" content="AZN Labs">
+
+    <meta property="og:image" content="https://azaanmr.github.io/favicon.png">
+
+    <meta property="og:image:alt" content="AZN Labs">
+
+
+    <!-- =========================================================
+         TWITTER / X
+    ========================================================== -->
+
+    <meta name="twitter:card" content="summary_large_image">
+
+    <meta name="twitter:title" content="Muhammad Azaan M R | AZN Labs">
+
+    <meta name="twitter:description" content="AZN Labs — premium Android applications by Muhammad Azaan M R.">
+
+    <meta name="twitter:image" content="https://azaanmr.github.io/favicon.png">
+
+    <meta name="twitter:image:alt" content="AZN Labs">
+
+
+    <!-- =========================================================
+         STRUCTURED DATA: WEBSITE
+    ========================================================== -->
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "AZN Labs",
+        "url": "https://azaanmr.github.io/",
+        "description": "Premium Android applications by Muhammad Azaan M R.",
+        "publisher": {
+            "@type": "Person",
+            "name": "Muhammad Azaan M R",
+            "url": "https://azaanmr.github.io/",
+            "sameAs": [
+                "https://github.com/azaanmr",
+                "https://www.linkedin.com/in/muhammad-azaan-mr/"
+            ]
+        }
+    }
+    </script>
+
+
+    <!-- =========================================================
+         STRUCTURED DATA: PERSON
+    ========================================================== -->
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Muhammad Azaan M R",
+        "alternateName": "azaanmr",
+        "url": "https://azaanmr.github.io/",
+        "jobTitle": "Android App Developer",
+        "sameAs": [
+            "https://github.com/azaanmr",
+            "https://www.linkedin.com/in/muhammad-azaan-mr/"
+        ],
+        "knowsAbout": [
+            "Android Development",
+            "Mobile Application Development",
+            "Software Development",
+            "Web Development",
+            "Automation"
+        ]
+    }
+    </script>
+
+
+    <style>
+        /* =========================================================
+           RESET
+        ========================================================= */
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+
+        /* =========================================================
+           VARIABLES
+        ========================================================= */
+
+        :root {
+            --bg: #080a0d;
+            --bg-soft: #0d1014;
+
+            --card: #11151a;
+            --card-hover: #151a20;
+
+            --border: rgba(255, 255, 255, 0.075);
+            --border-strong: rgba(255, 255, 255, 0.12);
+
+            --text: #f4f6f8;
+            --muted: #929ca9;
+            --muted-light: #b5bec9;
+
+            --accent: #8aa6ff;
+            --accent-light: #a7bcff;
+
+            --shadow:
+                0 18px 50px rgba(0, 0, 0, 0.28);
+
+            --max-width: 1120px;
+        }
+
+
+        /* =========================================================
+           BASE
+        ========================================================= */
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+
+        body {
+            min-height: 100vh;
+            overflow-x: hidden;
+
+            background:
+                radial-gradient(circle at 78% 8%,
+                    rgba(91, 124, 255, 0.09),
+                    transparent 28%),
+                var(--bg);
+
+            color: var(--text);
+
+            font-family:
+                -apple-system,
+                BlinkMacSystemFont,
+                "Segoe UI",
+                Roboto,
+                Helvetica,
+                Arial,
+                sans-serif;
+
+            line-height: 1.6;
+
+            -webkit-font-smoothing: antialiased;
+
+            text-rendering: optimizeLegibility;
+        }
+
+
+        ::selection {
+            background:
+                rgba(125, 156, 255, 0.28);
+
+            color: white;
+        }
+
+
+        img {
+            display: block;
+            max-width: 100%;
+        }
+
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+
+        button,
+        a {
+            -webkit-tap-highlight-color: transparent;
+        }
+
+
+        p,
+        h1,
+        h2,
+        h3 {
+            overflow-wrap: break-word;
+        }
+
+
+        .container {
+            width:
+                min(calc(100% - 48px),
+                    var(--max-width));
+
+            margin-inline: auto;
+        }
+
+
+        /* =========================================================
+           NAVIGATION
+        ========================================================= */
+
+        nav {
+            position: sticky;
+            top: 0;
+
+            z-index: 100;
+
+            border-bottom:
+                1px solid rgba(255, 255, 255, 0.055);
+
+            background:
+                rgba(8, 10, 13, 0.78);
+
+            backdrop-filter:
+                blur(18px);
+
+            -webkit-backdrop-filter:
+                blur(18px);
+        }
+
+
+        .nav-inner {
+            min-height: 72px;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: space-between;
+        }
+
+
+        .brand {
+            display: inline-flex;
+
+            align-items: center;
+
+            font-size: 19px;
+            font-weight: 800;
+
+            letter-spacing: -0.7px;
+        }
+
+
+        .brand span {
+            color: var(--accent);
+        }
+
+
+        .nav-links {
+            display: flex;
+
+            align-items: center;
+
+            gap: 30px;
+
+            list-style: none;
+
+            color: var(--muted);
+
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+
+        .nav-links a {
+            transition:
+                color 0.2s ease,
+                opacity 0.2s ease;
+        }
+
+
+        .nav-links a:hover {
+            color: var(--text);
+        }
+
+
+        /* =========================================================
+           HERO
+        ========================================================= */
+
+        .hero {
+            position: relative;
+
+            min-height:
+                calc(100vh - 72px);
+
+            display: flex;
+
+            align-items: center;
+
+            padding:
+                clamp(88px, 10vw, 105px) 0 clamp(92px, 11vw, 140px);
+
+            overflow: hidden;
+            isolation: isolate;
+        }
+
+
+        .hero::before {
+            content: "";
+
+            position: absolute;
+
+            width: 520px;
+            height: 520px;
+
+            right: -180px;
+            top: -100px;
+
+            border-radius: 50%;
+
+            background:
+                radial-gradient(circle,
+                    rgba(125, 156, 255, 0.13),
+                    rgba(125, 156, 255, 0) 68%);
+
+            pointer-events: none;
+        }
+
+
+        .hero::after {
+            content: "";
+
+            position: absolute;
+
+            width: 420px;
+            height: 420px;
+
+            left: -230px;
+            bottom: -220px;
+
+            border-radius: 50%;
+
+            background:
+                radial-gradient(circle,
+                    rgba(63, 93, 180, 0.08),
+                    rgba(63, 93, 180, 0) 68%);
+
+            pointer-events: none;
+        }
+
+
+        .hero-content {
+            position: relative;
+
+            z-index: 1;
+
+            width: 100%;
+            max-width: 960px;
+            min-width: 0;
+        }
+
+
+        .hero-name {
+            margin-bottom: 27px;
+
+            color: var(--accent);
+
+            font-size: 14px;
+            font-weight: 800;
+
+            letter-spacing: 2px;
+
+            text-transform: uppercase;
+        }
+
+
+        /*
+           Single real H1.
+
+           Important:
+           The fallback color is kept as a normal visible color.
+           Browsers that support background clipping get the gradient;
+           browsers that do not still display the title normally.
+        */
+
+        .hero h1 {
+            display: block;
+
+            margin:
+                0 0 35px;
+
+            padding:
+                0.04em 0 0.12em;
+
+            font-size:
+                clamp(60px,
+                    9.2vw,
+                    122px);
+
+            font-weight: 800;
+
+            line-height: 1.12;
+
+            letter-spacing:
+                clamp(-6px,
+                    -0.5vw,
+                    -3px);
+
+            white-space: nowrap;
+
+            overflow: visible;
+
+            color: #f4f6f8;
+
+            background:
+                linear-gradient(110deg,
+                    #f7f8fa 0%,
+                    #dce3ee 42%,
+                    #9eb5ff 100%);
+
+            -webkit-background-clip: text;
+            background-clip: text;
+
+            -webkit-text-fill-color: transparent;
+        }
+
+
+        .hero-subtitle {
+            max-width: 850px;
+
+            margin-bottom: 23px;
+
+            font-size:
+                clamp(27px,
+                    4vw,
+                    44px);
+
+            font-weight: 680;
+
+            line-height: 1.08;
+
+            letter-spacing: -2px;
+        }
+
+
+        .hero-description {
+            max-width: 720px;
+
+            margin-bottom: 36px;
+
+            color: var(--muted-light);
+
+            font-size: 18px;
+
+            line-height: 1.75;
+        }
+
+
+        .hero-description strong {
+            color: var(--text);
+        }
+
+
+        /* =========================================================
+           BUTTONS
+        ========================================================= */
+
+        .buttons {
+            display: flex;
+
+            align-items: center;
+
+            gap: 12px;
+
+            flex-wrap: wrap;
+        }
+
+
+        .button {
+            display: inline-flex;
+
+            align-items: center;
+            justify-content: center;
+
+            min-height: 48px;
+
+            padding:
+                0 19px;
+
+            border:
+                1px solid var(--border-strong);
+
+            border-radius: 10px;
+
+            font-size: 14px;
+            font-weight: 700;
+
+            transition:
+                transform 0.2s ease,
+                background 0.2s ease,
+                border-color 0.2s ease,
+                opacity 0.2s ease;
+        }
+
+
+        .button.primary {
+            background: var(--text);
+
+            color: #0b0d10;
+
+            border-color:
+                var(--text);
+        }
+
+
+        .button.primary:hover {
+            transform: translateY(-2px);
+
+            opacity: 0.96;
+
+            box-shadow:
+                0 10px 28px rgba(0, 0, 0, 0.24);
+        }
+
+
+        .button.secondary {
+            background:
+                rgba(255, 255, 255, 0.015);
+
+            color: var(--text);
+        }
+
+
+        .button.secondary:hover {
+            transform: translateY(-2px);
+
+            background:
+                rgba(255, 255, 255, 0.055);
+
+            border-color:
+                rgba(255, 255, 255, 0.18);
+        }
+
+
+        /* =========================================================
+           GENERAL SECTIONS
+        ========================================================= */
+
+        section {
+            padding:
+                clamp(78px, 9vw, 110px) 0;
+        }
+
+
+        .section-label {
+            margin-bottom: 12px;
+
+            color: var(--accent);
+
+            font-size: 11px;
+            font-weight: 800;
+
+            letter-spacing: 1.8px;
+
+            text-transform: uppercase;
+        }
+
+
+        .section-heading {
+            max-width: 750px;
+
+            margin-bottom: 46px;
+        }
+
+
+        .section-heading h2 {
+            font-size:
+                clamp(34px,
+                    4vw,
+                    48px);
+
+            line-height: 1.05;
+
+            letter-spacing: -2px;
+        }
+
+
+        .section-heading p {
+            max-width: 690px;
+
+            margin-top: 16px;
+
+            color: var(--muted);
+
+            font-size: 16px;
+
+            line-height: 1.75;
+        }
+
+
+        /* =========================================================
+           AZN LABS INTRO
+        ========================================================= */
+
+        .intro-grid {
+            display: grid;
+
+            grid-template-columns:
+                minmax(0, 1.15fr) minmax(0, 0.85fr);
+
+            gap: 18px;
+        }
+
+
+        .intro-card {
+            min-width: 0;
+            padding: 34px;
+
+            border:
+                1px solid var(--border);
+
+            border-radius: 18px;
+
+            background:
+                linear-gradient(145deg,
+                    rgba(255, 255, 255, 0.025),
+                    rgba(255, 255, 255, 0.008)),
+                var(--card);
+
+            box-shadow:
+                var(--shadow);
+        }
+
+
+        .intro-card.large {
+            min-height: 260px;
+        }
+
+
+        .intro-card h3 {
+            margin-bottom: 13px;
+
+            font-size: 25px;
+
+            letter-spacing: -0.8px;
+        }
+
+
+        .intro-card p {
+            color: var(--muted);
+
+            font-size: 15px;
+
+            line-height: 1.8;
+        }
+
+
+        .labs-wordmark {
+            margin-bottom: 16px;
+
+            font-size: 36px;
+
+            font-weight: 850;
+
+            line-height: 1;
+
+            letter-spacing: -2px;
+        }
+
+
+        .labs-wordmark span {
+            color: var(--accent);
+        }
+
+
+        /* =========================================================
+           APP GRID
+        ========================================================= */
+
+        .app-grid {
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, minmax(0, 1fr));
+
+            gap: 18px;
+        }
+
+
+        .app-card {
+            position: relative;
+            min-width: 0;
+
+            display: flex;
+
+            flex-direction: column;
+
+            min-height: 390px;
+
+            padding: 28px;
+
+            overflow: hidden;
+
+            border:
+                1px solid var(--border);
+
+            border-radius: 18px;
+
+            background:
+                linear-gradient(145deg,
+                    rgba(255, 255, 255, 0.022),
+                    rgba(255, 255, 255, 0)),
+                var(--card);
+
+            transition:
+                transform 0.25s ease,
+                border-color 0.25s ease,
+                background 0.25s ease;
+        }
+
+
+        .app-card::before {
+            content: "";
+
+            position: absolute;
+
+            width: 180px;
+            height: 180px;
+
+            top: -90px;
+            right: -80px;
+
+            border-radius: 50%;
+
+            background:
+                radial-gradient(circle,
+                    rgba(125, 156, 255, 0.075),
+                    transparent 70%);
+
+            pointer-events: none;
+        }
+
+
+        .app-card:hover {
+            transform:
+                translateY(-5px);
+
+            box-shadow:
+                0 18px 44px rgba(0, 0, 0, 0.20);
+
+            border-color:
+                rgba(125, 156, 255, 0.22);
+
+            background:
+                linear-gradient(145deg,
+                    rgba(255, 255, 255, 0.035),
+                    rgba(255, 255, 255, 0)),
+                var(--card-hover);
+        }
+
+
+        .app-icon {
+            position: relative;
+
+            z-index: 1;
+
+            width: 76px;
+            height: 76px;
+
+            margin-bottom: 24px;
+
+            overflow: hidden;
+
+            border-radius: 18px;
+
+            border:
+                1px solid rgba(255,
+                    255,
+                    255,
+                    0.09);
+
+            background: #0d1014;
+
+            box-shadow:
+                0 10px 25px rgba(0, 0, 0, 0.25);
+        }
+
+
+        .app-icon img {
+            display: block;
+
+            width: 100%;
+            height: 100%;
+
+            object-fit: contain;
+        }
+
+
+        .app-card h3 {
+            margin-bottom: 11px;
+
+            font-size: 23px;
+
+            line-height: 1.1;
+
+            letter-spacing: -0.8px;
+        }
+
+
+        .app-card p {
+            color: var(--muted);
+
+            font-size: 14px;
+
+            line-height: 1.75;
+        }
+
+
+        .tags {
+            display: flex;
+
+            flex-wrap: wrap;
+
+            gap: 7px;
+
+            margin-top: 20px;
+        }
+
+
+        .tag {
+            padding:
+                5px 9px;
+
+            border:
+                1px solid var(--border);
+
+            border-radius: 6px;
+
+            background:
+                rgba(255, 255, 255, 0.018);
+
+            color: #aeb7c3;
+
+            font-size: 10px;
+
+            font-weight: 600;
+        }
+
+
+        .app-link {
+            display: inline-block;
+
+            margin-top: auto;
+
+            padding-top: 25px;
+
+            color: var(--accent);
+
+            font-size: 14px;
+
+            font-weight: 700;
+        }
+
+
+        .app-link:hover {
+            color: var(--accent-light);
+        }
+
+
+        /* =========================================================
+           WEBSUNeed
+        ========================================================= */
+
+        .websuneed-card {
+            grid-column:
+                1 / -1;
+
+            min-height: 310px;
+
+            background:
+                radial-gradient(circle at 82% 15%,
+                    rgba(0,
+                        210,
+                        255,
+                        0.09),
+                    transparent 33%),
+                radial-gradient(circle at 15% 100%,
+                    rgba(69,
+                        75,
+                        255,
+                        0.06),
+                    transparent 32%),
+                var(--card);
+        }
+
+
+        .websuneed-logo {
+            margin-bottom: 21px;
+
+            font-size: 31px;
+
+            font-weight: 850;
+
+            letter-spacing: -1.7px;
+        }
+
+
+        .websuneed-logo .white {
+            color: #f3f5f7;
+        }
+
+
+        .websuneed-logo .blue {
+            color: #17d9ef;
+        }
+
+
+        .websuneed-kicker {
+            margin-bottom: 10px;
+
+            color: #8da0b4;
+
+            font-size: 11px;
+
+            font-weight: 800;
+
+            letter-spacing: 1.5px;
+
+            text-transform: uppercase;
+        }
+
+
+        /* =========================================================
+           ABOUT
+        ========================================================= */
+
+        .about-layout {
+            display: grid;
+
+            grid-template-columns:
+                1.1fr 0.9fr;
+
+            gap: 70px;
+
+            align-items: start;
+        }
+
+
+        .about-copy p {
+            margin-bottom: 20px;
+
+            color: var(--muted);
+
+            font-size: 16px;
+
+            line-height: 1.85;
+        }
+
+
+        .about-copy strong {
+            color: var(--text);
+        }
+
+
+        .principles {
+            display: grid;
+
+            gap: 12px;
+        }
+
+
+        .principle {
+            padding:
+                19px 20px;
+
+            border:
+                1px solid var(--border);
+
+            border-radius: 12px;
+
+            background:
+                rgba(255, 255, 255, 0.018);
+        }
+
+
+        .principle strong {
+            display: block;
+
+            margin-bottom: 4px;
+
+            font-size: 14px;
+        }
+
+
+        .principle span {
+            color: var(--muted);
+
+            font-size: 13px;
+        }
+
+
+        /* =========================================================
+           DEVELOPMENT
+        ========================================================= */
+
+        .skill-list {
+            display: flex;
+
+            flex-wrap: wrap;
+
+            gap: 10px;
+        }
+
+
+        .skill {
+            padding:
+                10px 14px;
+
+            border:
+                1px solid var(--border);
+
+            border-radius: 9px;
+
+            background:
+                rgba(255, 255, 255, 0.018);
+
+            color: var(--muted-light);
+
+            font-size: 13px;
+
+            font-weight: 600;
+        }
+
+
+        /* =========================================================
+           CONTACT
+        ========================================================= */
+
+        .contact-section {
+            background:
+                linear-gradient(180deg,
+                    rgba(255, 255, 255, 0.012),
+                    rgba(255, 255, 255, 0.025));
+
+            border-top:
+                1px solid var(--border);
+
+            border-bottom:
+                1px solid var(--border);
+        }
+
+
+        .contact-box {
+            max-width: 820px;
+        }
+
+
+        .contact-box h2 {
+            margin-bottom: 15px;
+
+            font-size:
+                clamp(36px,
+                    5vw,
+                    52px);
+
+            line-height: 1;
+
+            letter-spacing: -2.2px;
+        }
+
+
+        .contact-box p {
+            max-width: 650px;
+
+            margin-bottom: 30px;
+
+            color: var(--muted);
+
+            font-size: 16px;
+        }
+
+
+        /* =========================================================
+           FOOTER
+        ========================================================= */
+
+        footer {
+            padding:
+                32px 0;
+
+            color: #69737f;
+
+            font-size: 12px;
+        }
+
+
+        .footer-inner {
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            gap: 20px;
+        }
+
+
+        /* =========================================================
+           ANIMATION
+        ========================================================= */
+
+        .fade-in {
+            opacity: 0;
+
+            transform:
+                translateY(18px);
+
+            animation:
+                fadeInUp 0.7s cubic-bezier(0.22,
+                    1,
+                    0.36,
+                    1) forwards;
+        }
+
+
+        @keyframes fadeInUp {
+
+            to {
+                opacity: 1;
+
+                transform:
+                    translateY(0);
+            }
+
+        }
+
+
+        /* =========================================================
+           ACCESSIBILITY
+        ========================================================= */
+
+        :focus-visible {
+            outline:
+                2px solid var(--accent);
+
+            outline-offset:
+                3px;
+        }
+
+
+        /* =========================================================
+           RESPONSIVE
+        ========================================================= */
+
+        @media (max-width: 960px) {
+
+            .container {
+                width:
+                    min(calc(100% - 40px),
+                        var(--max-width));
+            }
+
+
+            .app-grid {
+                grid-template-columns:
+                    repeat(2, minmax(0, 1fr));
+            }
+
+
+            .about-layout {
+                grid-template-columns: 1fr;
+
+                gap: 42px;
+            }
+
+
+            .intro-grid {
+                grid-template-columns: 1fr;
+            }
+
+
+            .intro-card.large {
+                min-height: auto;
+            }
+
+
+            .hero-content {
+                max-width: 900px;
+            }
+
+        }
+
+
+        @media (max-width: 760px) {
+
+            .container {
+                width:
+                    min(calc(100% - 32px),
+                        var(--max-width));
+            }
+
+
+            .nav-inner {
+                min-height: 64px;
+            }
+
+
+            .nav-links {
+                display: none;
+            }
+
+
+            .hero {
+                min-height: auto;
+
+                padding:
+                    78px 0 92px;
+            }
+
+
+            .hero-name {
+                margin-bottom: 18px;
+
+                font-size: 12px;
+
+                letter-spacing: 1.6px;
+            }
+
+
+            .hero h1 {
+                max-width: 100%;
+
+                margin-bottom: 27px;
+
+                font-size:
+                    clamp(52px,
+                        16vw,
+                        82px);
+
+                line-height: 1.08;
+
+                letter-spacing:
+                    clamp(-3.5px,
+                        -0.6vw,
+                        -2px);
+
+                white-space: normal;
+            }
+
+
+            .hero-subtitle {
+                max-width: 100%;
+
+                margin-bottom: 18px;
+
+                font-size:
+                    clamp(25px,
+                        7vw,
+                        34px);
+
+                line-height: 1.1;
+
+                letter-spacing: -1.2px;
+            }
+
+
+            .hero-description {
+                max-width: 100%;
+
+                margin-bottom: 28px;
+
+                font-size: 16px;
+
+                line-height: 1.7;
+            }
+
+
+            .buttons {
+                width: 100%;
+
+                gap: 10px;
+            }
+
+
+            .button {
+                flex: 1 1 160px;
+
+                min-height: 50px;
+            }
+
+
+            section {
+                padding:
+                    72px 0;
+            }
+
+
+            .section-heading {
+                margin-bottom: 30px;
+            }
+
+
+            .section-heading h2 {
+                font-size:
+                    clamp(31px,
+                        8vw,
+                        38px);
+
+                letter-spacing: -1.4px;
+            }
+
+
+            .section-heading p {
+                font-size: 15px;
+
+                line-height: 1.7;
+            }
+
+
+            .intro-card,
+            .app-card {
+                padding: 24px;
+
+                border-radius: 16px;
+            }
+
+
+            .labs-wordmark {
+                font-size: 32px;
+            }
+
+
+            .app-grid {
+                grid-template-columns: 1fr;
+
+                gap: 14px;
+            }
+
+
+            .app-card {
+                min-height: 0;
+            }
+
+
+            .websuneed-card {
+                grid-column: auto;
+            }
+
+
+            .about-layout {
+                gap: 34px;
+            }
+
+
+            .about-copy p {
+                font-size: 15px;
+
+                line-height: 1.75;
+            }
+
+
+            .contact-box h2 {
+                font-size:
+                    clamp(34px,
+                        9vw,
+                        46px);
+            }
+
+
+            .footer-inner {
+                align-items: flex-start;
+
+                flex-direction: column;
+
+                gap: 9px;
+            }
+
+        }
+
+
+        @media (max-width: 420px) {
+
+            .container {
+                width:
+                    calc(100% - 28px);
+            }
+
+
+            .hero {
+                padding:
+                    68px 0 82px;
+            }
+
+
+            .hero h1 {
+                font-size:
+                    clamp(48px,
+                        15.5vw,
+                        64px);
+
+                letter-spacing: -2.5px;
+            }
+
+
+            .hero-subtitle {
+                font-size: 27px;
+            }
+
+
+            .buttons {
+                flex-direction: column;
+            }
+
+
+            .button {
+                width: 100%;
+                flex: none;
+            }
+
+
+            .app-icon {
+                width: 68px;
+                height: 68px;
+
+                border-radius: 16px;
+            }
+
+
+            .app-card h3 {
+                font-size: 21px;
+            }
+
+        }
+
+
+        @media (prefers-reduced-motion: reduce) {
+
+            html {
+                scroll-behavior: auto;
+            }
+
+
+            *,
+            *::before,
+            *::after {
+                animation-duration:
+                    0.01ms !important;
+
+                animation-iteration-count:
+                    1 !important;
+
+                transition-duration:
+                    0.01ms !important;
+            }
+
+        }
+    </style>
+</head>
+
+
+<body>
+
+
+    <!-- =========================================================
+         NAVIGATION
+    ========================================================== -->
+
+    <nav aria-label="Main navigation">
+
+        <div class="container nav-inner">
+
+            <a href="/" class="brand" aria-label="AZN Labs home">
+                AZN <span>Labs.</span>
+            </a>
+
+
+            <ul class="nav-links">
+
+                <li>
+                    <a href="#about">
+                        About
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#apps">
+                        Apps
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#websuneed">
+                        WebsUNeed
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#contact">
+                        Contact
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </nav>
+
+
+
+    <main>
+
+
+        <!-- =====================================================
+             HERO
+        ====================================================== -->
+
+        <header class="hero">
+
+            <div class="container">
+
+                <div class="hero-content fade-in">
+
+                    <p class="hero-name">
+                        Muhammad Azaan M R
+                    </p>
+
+
+                    <h1>
+                        AZN Labs
+                    </h1>
+
+
+                    <div class="hero-subtitle">
+                        Premium Android Applications
+                    </div>
+
+
+                    <p class="hero-description">
+                        Creating polished, useful Android applications
+                        with attention to
+                        <strong>design</strong>,
+                        <strong>usability</strong>,
+                        <strong>privacy</strong>
+                        and the details that make an app worth using.
+                    </p>
+
+
+                    <div class="buttons">
+
+                        <a href="#apps" class="button primary">
+                            Explore our apps
+                        </a>
+
+
+                        <a href="https://play.google.com/store/apps/dev?id=7607789726484682256" target="_blank"
+                            rel="noopener noreferrer" class="button secondary">
+                            Google Play ↗
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- =====================================================
+             AZN LABS INTRO
+        ====================================================== -->
+
+        <section id="about">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="section-label">
+                        AZN Labs
+                    </p>
+
+
+                    <h2>
+                        Premium Android applications.
+                    </h2>
+
+
+                    <p>
+                        AZN Labs is the Android app development brand of
+                        Muhammad Azaan M R, focused on creating polished,
+                        useful and thoughtfully designed mobile applications.
+                    </p>
+
+                </div>
+
+
+                <div class="intro-grid">
+
+
+                    <article class="intro-card large">
+
+                        <div class="labs-wordmark">
+                            AZN <span>Labs</span>
+                        </div>
+
+
+                        <p>
+                            From productivity tools to specialized
+                            utilities, AZN Labs develops Android
+                            applications with attention to design,
+                            reliability and the small details that make
+                            an application pleasant to use.
+                        </p>
+
+                    </article>
+
+
+                    <article class="intro-card">
+
+                        <h3>
+                            Our approach
+                        </h3>
+
+
+                        <p>
+                            Useful features come first. Privacy, user
+                            control and offline functionality receive
+                            particular attention whenever they make sense
+                            for the product.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             APPLICATIONS
+        ====================================================== -->
+
+        <section id="apps">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="section-label">
+                        Applications
+                    </p>
+
+
+                    <h2>
+                        Apps from AZN Labs.
+                    </h2>
+
+
+                    <p>
+                        Android applications created to solve specific
+                        problems and provide useful everyday tools.
+                    </p>
+
+                </div>
+
+
+                <div class="app-grid">
+
+
+                    <!-- ANY ALARM -->
+
+                    <article class="app-card">
+
+                        <div class="app-icon">
+
+                            <img src="/anyalarm.png" alt="Any Alarm app icon" width="76" height="76">
+
+                        </div>
+
+
+                        <h3>
+                            Any Alarm
+                        </h3>
+
+
+                        <p>
+                            An advanced alarm application designed to make
+                            waking up harder to ignore. It can use challenges
+                            such as GPS tasks, mathematical problems and
+                            QR or barcode scanning instead of relying only
+                            on a conventional alarm.
+                        </p>
+
+
+                        <div class="tags">
+
+                            <span class="tag">
+                                Android
+                            </span>
+
+                            <span class="tag">
+                                GPS
+                            </span>
+
+                            <span class="tag">
+                                QR
+                            </span>
+
+                            <span class="tag">
+                                Math
+                            </span>
+
+                        </div>
+
+
+                        <a class="app-link"
+                            href="https://play.google.com/store/apps/details?id=com.aznenterprises.anyalarm"
+                            target="_blank" rel="noopener noreferrer">
+                            View on Google Play →
+                        </a>
+
+                    </article>
+
+
+
+                    <!-- NET EXPENSE -->
+
+                    <article class="app-card">
+
+                        <div class="app-icon">
+
+                            <img src="/net.png" alt="NET Expense app icon" width="76" height="76">
+
+                        </div>
+
+
+                        <h3>
+                            NET Expense
+                        </h3>
+
+
+                        <p>
+                            An offline-capable expense and budget manager
+                            for tracking spending, managing budgets,
+                            viewing analytics and keeping track of meals.
+                        </p>
+
+
+                        <div class="tags">
+
+                            <span class="tag">
+                                Android
+                            </span>
+
+                            <span class="tag">
+                                Offline
+                            </span>
+
+                            <span class="tag">
+                                Finance
+                            </span>
+
+                            <span class="tag">
+                                Analytics
+                            </span>
+
+                        </div>
+
+
+                        <a class="app-link"
+                            href="https://play.google.com/store/apps/details?id=com.aznenterprises.tracksmith"
+                            target="_blank" rel="noopener noreferrer">
+                            View on Google Play →
+                        </a>
+
+                    </article>
+
+
+
+                    <!-- MINESAVES -->
+
+                    <article class="app-card">
+
+                        <div class="app-icon">
+
+                            <img src="/minesaves.png" alt="MineSaves app icon" width="76" height="76">
+
+                        </div>
+
+
+                        <h3>
+                            MineSaves
+                        </h3>
+
+
+                        <p>
+                            A local file utility for Minecraft Bedrock
+                            Edition that helps players manage world
+                            backups, organize saved worlds and use custom
+                            thumbnails.
+                        </p>
+
+
+                        <div class="tags">
+
+                            <span class="tag">
+                                Android
+                            </span>
+
+                            <span class="tag">
+                                MCPE
+                            </span>
+
+                            <span class="tag">
+                                Backups
+                            </span>
+
+                            <span class="tag">
+                                Files
+                            </span>
+
+                        </div>
+
+
+                        <a class="app-link"
+                            href="https://play.google.com/store/apps/details?id=com.aznenterprises.mcpebackup"
+                            target="_blank" rel="noopener noreferrer">
+                            View on Google Play →
+                        </a>
+
+                    </article>
+
+
+
+                    <!-- WEBSUNeed -->
+
+                    <article class="app-card websuneed-card" id="websuneed">
+
+                        <p class="websuneed-kicker">
+                            Web Development
+                        </p>
+
+
+                        <div class="websuneed-logo">
+
+                            <span class="white">Webs</span><span class="blue">UN</span><span class="white">eed</span>
+
+                        </div>
+
+
+                        <h3>
+                            WebsUNeed
+                        </h3>
+
+
+                        <p>
+                            A web development agency focused on creating
+                            modern websites and digital experiences for
+                            businesses, brands and organizations. Its work
+                            combines thoughtful design, responsive interfaces
+                            and performance-focused development to create
+                            professional web experiences.
+                        </p>
+
+
+                        <div class="tags">
+
+                            <span class="tag">
+                                Web Development
+                            </span>
+
+                            <span class="tag">
+                                UI/UX
+                            </span>
+
+                            <span class="tag">
+                                Websites
+                            </span>
+
+                            <span class="tag">
+                                Performance
+                            </span>
+
+                        </div>
+
+
+                        <a class="app-link" href="https://websuneed.netlify.app/" target="_blank"
+                            rel="noopener noreferrer">
+                            Visit WebsUNeed →
+                        </a>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             ABOUT THE BRAND
+        ====================================================== -->
+
+        <section>
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="section-label">
+                        About AZN Labs
+                    </p>
+
+
+                    <h2>
+                        Built around better apps.
+                    </h2>
+
+                </div>
+
+
+                <div class="about-layout">
+
+
+                    <div class="about-copy">
+
+                        <p>
+                            <strong>AZN Labs</strong> is an Android app
+                            development brand focused on creating polished,
+                            useful and thoughtfully designed mobile
+                            applications.
+                        </p>
+
+
+                        <p>
+                            The studio is led by
+                            <strong>Muhammad Azaan M R</strong>, with its
+                            work centered around turning practical ideas
+                            into reliable applications that people can
+                            actually use.
+                        </p>
+
+
+                        <p>
+                            AZN Labs pays attention to the details that
+                            shape an application beyond its basic features:
+                            interface design, user experience, reliability,
+                            privacy and the amount of control given to users.
+                        </p>
+
+
+                        <p>
+                            Alongside Android applications, the work also
+                            extends into software, automation and web
+                            development. <strong>WebsUNeed</strong> handles
+                            the web-development side, creating modern
+                            websites and digital experiences for businesses,
+                            brands and organizations.
+                        </p>
+
+                    </div>
+
+
+                    <div class="principles">
+
+                        <div class="principle">
+
+                            <strong>
+                                Android first
+                            </strong>
+
+                            <span>
+                                Focused on creating polished Android
+                                applications.
+                            </span>
+
+                        </div>
+
+
+                        <div class="principle">
+
+                            <strong>
+                                Thoughtful design
+                            </strong>
+
+                            <span>
+                                Interfaces designed around clarity and
+                                usability.
+                            </span>
+
+                        </div>
+
+
+                        <div class="principle">
+
+                            <strong>
+                                Privacy
+                            </strong>
+
+                            <span>
+                                Avoid unnecessary data collection and
+                                dependencies.
+                            </span>
+
+                        </div>
+
+
+                        <div class="principle">
+
+                            <strong>
+                                Useful by design
+                            </strong>
+
+                            <span>
+                                Applications built around real needs
+                                and problems.
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             DEVELOPMENT AREAS
+        ====================================================== -->
+
+        <section>
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="section-label">
+                        Development
+                    </p>
+
+
+                    <h2>
+                        Areas of work.
+                    </h2>
+
+
+                    <p>
+                        Android development is the primary focus, with
+                        related work across software, automation and the web.
+                    </p>
+
+                </div>
+
+
+                <div class="skill-list">
+
+                    <span class="skill">
+                        Android Development
+                    </span>
+
+                    <span class="skill">
+                        Mobile Applications
+                    </span>
+
+                    <span class="skill">
+                        Software Engineering
+                    </span>
+
+                    <span class="skill">
+                        Web Development
+                    </span>
+
+                    <span class="skill">
+                        Automation
+                    </span>
+
+                    <span class="skill">
+                        Developer Tools
+                    </span>
+
+                    <span class="skill">
+                        Utility Applications
+                    </span>
+
+                    <span class="skill">
+                        Privacy-focused Software
+                    </span>
+
+                    <span class="skill">
+                        Offline-first Design
+                    </span>
+
+                    <span class="skill">
+                        AI-assisted Development
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             CONTACT
+        ====================================================== -->
+
+        <section id="contact" class="contact-section">
+
+            <div class="container">
+
+                <div class="contact-box">
+
+                    <p class="section-label">
+                        Contact & profiles
+                    </p>
+
+
+                    <h2>
+                        Find AZN Labs online.
+                    </h2>
+
+
+                    <p>
+                        Explore the applications, projects and other work
+                        associated with Muhammad Azaan M R and AZN Labs.
+                    </p>
+
+
+                    <div class="buttons">
+
+                        <a href="https://github.com/azaanmr" target="_blank" rel="noopener noreferrer"
+                            class="button primary">
+                            GitHub ↗
+                        </a>
+
+
+                        <a href="https://www.linkedin.com/in/muhammad-azaan-mr/" target="_blank"
+                            rel="noopener noreferrer" class="button secondary">
+                            LinkedIn ↗
+                        </a>
+
+
+                        <a href="https://play.google.com/store/apps/dev?id=7607789726484682256" target="_blank"
+                            rel="noopener noreferrer" class="button secondary">
+                            Google Play ↗
+                        </a>
+
+
+                        <a href="https://websuneed.netlify.app/" target="_blank" rel="noopener noreferrer"
+                            class="button secondary">
+                            WebsUNeed ↗
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =========================================================
+         FOOTER
+    ========================================================== -->
+
+    <footer>
+
+        <div class="container footer-inner">
+
+            <span>
+                © <span id="year"></span>
+                Muhammad Azaan M R · AZN Labs
+            </span>
+
+
+            <span>
+                Built with HTML, CSS & JavaScript
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <script>
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+    </script>
+
+</body>
+
+</html>
