@@ -893,14 +893,62 @@
         }
 
 
+        .app-links-group {
+            display: flex;
+
+            gap: 16px;
+
+            flex-wrap: wrap;
+
+            margin-top: auto;
+
+            padding-top: 25px;
+        }
+
+
+        /* =========================================================
+           SECONDARY PROJECTS (WEBSUNeed & LeetCompanies)
+        ========================================================= */
+
+        .secondary-projects {
+            margin-top: 56px;
+
+            padding-top: 48px;
+
+            border-top:
+                1px solid var(--border);
+        }
+
+
+        .secondary-heading {
+            margin-bottom: 28px;
+        }
+
+
+        .secondary-heading h3 {
+            font-size: 24px;
+
+            font-weight: 750;
+
+            letter-spacing: -0.8px;
+        }
+
+
+        .secondary-grid {
+            display: grid;
+
+            grid-template-columns:
+                repeat(2, minmax(0, 1fr));
+
+            gap: 18px;
+        }
+
+
         /* =========================================================
            WEBSUNeed
         ========================================================= */
 
         .websuneed-card {
-            grid-column:
-                1 / -1;
-
             min-height: 310px;
 
             background:
@@ -1193,6 +1241,11 @@
             }
 
 
+            .websuneed-card {
+                grid-column: 1 / -1;
+            }
+
+
             .about-layout {
                 grid-template-columns: 1fr;
 
@@ -1357,6 +1410,13 @@
 
 
             .app-grid {
+                grid-template-columns: 1fr;
+
+                gap: 14px;
+            }
+
+
+            .secondary-grid {
                 grid-template-columns: 1fr;
 
                 gap: 14px;
@@ -1862,66 +1922,163 @@
 
                     </article>
 
+                </div>
 
 
-                    <!-- WEBSUNeed -->
+                <!-- OTHER PROJECTS & SERVICES (Lower Priority) -->
 
-                    <article class="app-card websuneed-card" id="websuneed">
+                <div class="secondary-projects">
 
-                        <p class="websuneed-kicker">
-                            Web Development
+                    <div class="secondary-heading">
+
+                        <p class="section-label">
+                            Other Projects &amp; Services
                         </p>
-
-
-                        <div class="websuneed-logo">
-
-                            <span class="white">Webs</span><span class="blue">UN</span><span class="white">eed</span>
-
-                        </div>
-
 
                         <h3>
-                            WebsUNeed
+                            Open source &amp; web.
                         </h3>
 
-
-                        <p>
-                            A web development agency focused on creating
-                            modern websites and digital experiences for
-                            businesses, brands and organizations. Its work
-                            combines thoughtful design, responsive interfaces
-                            and performance-focused development to create
-                            professional web experiences.
-                        </p>
+                    </div>
 
 
-                        <div class="tags">
+                    <div class="secondary-grid">
 
-                            <span class="tag">
+
+                        <!-- LEETCOMPANIES -->
+
+                        <article class="app-card">
+
+                            <div class="app-icon">
+
+                                <img src="/leetcompanies.png" alt="LeetCompanies logo" width="76" height="76">
+
+                            </div>
+
+
+                            <h3>
+                                LeetCompanies
+                            </h3>
+
+
+                            <p>
+                                An open-source, client-side web application and Chrome extension
+                                for technical interview preparation. View real company-wise LeetCode
+                                occurrence badges directly on LeetCode problems or explore 470+ company
+                                question sheets with heatmaps and overlap matrix.
+                            </p>
+
+
+                            <div class="tags">
+
+                                <span class="tag">
+                                    Open Source
+                                </span>
+
+                                <span class="tag">
+                                    React 19
+                                </span>
+
+                                <span class="tag">
+                                    Chrome Extension
+                                </span>
+
+                                <span class="tag">
+                                    Interview Prep
+                                </span>
+
+                            </div>
+
+
+                            <div class="app-links-group">
+
+                                <a class="app-link" style="padding-top: 0;"
+                                    href="https://leetcompanies.netlify.app"
+                                    target="_blank" rel="noopener noreferrer">
+                                    Web App →
+                                </a>
+
+                                <a class="app-link" style="padding-top: 0; color: var(--muted-light);"
+                                    href="https://github.com/azaanmr/LeetCompanies-Extension"
+                                    target="_blank" rel="noopener noreferrer">
+                                    Extension ↗
+                                </a>
+
+                                <a class="app-link" style="padding-top: 0; color: var(--muted-light);"
+                                    href="https://github.com/azaanmr/LeetCompanies"
+                                    target="_blank" rel="noopener noreferrer">
+                                    GitHub ↗
+                                </a>
+
+                            </div>
+
+                        </article>
+
+
+
+                        <!-- WEBSUNeed -->
+
+                        <article class="app-card websuneed-card" id="websuneed">
+
+                            <p class="websuneed-kicker">
                                 Web Development
-                            </span>
-
-                            <span class="tag">
-                                UI/UX
-                            </span>
-
-                            <span class="tag">
-                                Websites
-                            </span>
-
-                            <span class="tag">
-                                Performance
-                            </span>
-
-                        </div>
+                            </p>
 
 
-                        <a class="app-link" href="https://websuneed.netlify.app/" target="_blank"
-                            rel="noopener noreferrer">
-                            Visit WebsUNeed →
-                        </a>
+                            <div class="websuneed-logo">
 
-                    </article>
+                                <span class="white">Webs</span><span class="blue">UN</span><span class="white">eed</span>
+
+                            </div>
+
+
+                            <h3>
+                                WebsUNeed
+                            </h3>
+
+
+                            <p>
+                                A web development agency focused on creating
+                                modern websites and digital experiences for
+                                businesses, brands and organizations. Its work
+                                combines thoughtful design, responsive interfaces
+                                and performance-focused development to create
+                                professional web experiences.
+                            </p>
+
+
+                            <div class="tags">
+
+                                <span class="tag">
+                                    Web Development
+                                </span>
+
+                                <span class="tag">
+                                    UI/UX
+                                </span>
+
+                                <span class="tag">
+                                    Websites
+                                </span>
+
+                                <span class="tag">
+                                    Performance
+                                </span>
+
+                            </div>
+
+
+                            <a class="app-link" href="https://websuneed.netlify.app/" target="_blank"
+                                rel="noopener noreferrer">
+                                Visit WebsUNeed →
+                            </a>
+
+                        </article>
+
+
+                    </div>
+
+                </div>
 
 
                 </div>
